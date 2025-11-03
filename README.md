@@ -1,16 +1,36 @@
-# telegram_clone_flutter
+# Telegram Clone (Flutter)
 
-A new Flutter project.
+A clone of the Telegram app built with **Flutter** and **Dart**.  
+Currently in early development stage.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Project Status
+> ⏳ Development Phase: **Initial setup & UI prototyping**
 
-A few resources to get you started if this is your first Flutter project:
+The project is in its early stage — focusing on:
+- App structure setup
+- Routing & theme system
+- Basic chat UI mockups
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Goal
+To build a functional clone of Telegram focusing on:
+- Real-time chat UI
+- Smooth animations
+- Modern Flutter architecture (MVVM or Clean Architecture)
+- Firebase or custom backend integration
+
+---
+
+## Tech Stack
+- **Language:** Dart  
+- **Framework:** Flutter  
+- **State Management:** (planned) Riverpod / Bloc / Provider  
+- **Backend:** (planned) Firebase / Supabase / Custom API  
+- **Platform:** Android, iOS
+
+---
+
+## 🗂️ Project Structure (planned)
