@@ -6,7 +6,7 @@ Currently in early development stage.
 ---
 
 ## Project Status
-> ⏳ Development Phase: **Initial setup & UI prototyping**
+>  Development Phase: **Initial setup & UI prototyping**
 
 The project is in its early stage — focusing on:
 - App structure setup
@@ -33,4 +33,4 @@ To build a functional clone of Telegram focusing on:
 
 ---
 
-## 🗂️ Project Structure (planned)
+## Project Structure (planned)
