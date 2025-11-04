@@ -31,7 +31,7 @@ class ChatRoomItem extends StatelessWidget {
         child: Row(
           children: [
             Image.network(chatRoomData.profileImage, width: 50, height: 50),
-            const SizedBox(width: 12),
+            SizedBox(width: 12),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -50,30 +50,32 @@ class ChatRoomItem extends StatelessWidget {
                     chatRoomData.content,
                     overflow: TextOverflow.ellipsis,
                     maxLines: 1,
-                    style: TextStyle(fontFamily: 'D2Coding'
-                    ),
+                    style: TextStyle(fontFamily: 'D2Coding'),
                   ),
                 ],
               ),
             ),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.center,
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Text(
-                  chatRoomData.dayOfTheWeek,
-                  overflow: TextOverflow.ellipsis,
-                  maxLines: 1,
-                ),
-                if (chatRoomData.newMessage != null)
+            Flexible(
+              flex: 0,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
                   Text(
-                    chatRoomData.newMessage!,
+                    chatRoomData.dayOfTheWeek,
                     overflow: TextOverflow.ellipsis,
                     maxLines: 1,
-                  )
-                else
-                  Text(""),
-              ],
+                  ),
+                  if (chatRoomData.newMessage != null)
+                    Text(
+                      chatRoomData.newMessage!,
+                      overflow: TextOverflow.ellipsis,
+                      maxLines: 1,
+                    )
+                  else
+                    Text(""),
+                ],
+              ),
             ),
           ],
         ),
