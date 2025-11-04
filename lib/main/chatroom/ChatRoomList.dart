@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../components/Divider.dart';
 import '../../source/color_palette.dart';
 import 'ChatRoom.dart';
 import 'ChatRoomItem.dart';
@@ -29,17 +30,7 @@ class ChatRoomList extends StatelessWidget {
         );
       },
       separatorBuilder: (context, index) {
-        return Divider(
-          height: 0,
-          //여백 높이
-          color: ColorPalette.grey,
-          // 선 색상
-          thickness: 0.5,
-          // 선 두께
-          indent: 0,
-          // 왼쪽 여백
-          endIndent: 0, // 오른쪽 여백
-        );
+        return CustomDivider();
       },
     );
   }
