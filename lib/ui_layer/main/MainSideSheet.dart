@@ -25,7 +25,7 @@ class _MainSideSheetState extends State<MainSideSheet>
         CustomDrawerHeader(
           name: '홍 길동',
           phoneNumber: '+82 10-1234-5678',
-          imagePath: 'assets/bbanto.png',
+          profileImage: 'https://i.pravatar.cc/150?img=1',
           isExpanded: _isExpanded,
           onToggle: () {
             setState(() {
@@ -40,7 +40,21 @@ class _MainSideSheetState extends State<MainSideSheet>
           secondChild: Column(
             children: [
               ListTile(
-                leading: Image.network('https://i.pravatar.cc/150?img=1', width: 50, height: 50),
+                leading: SizedBox(
+                  width: 50,
+                  height: 50,
+                  child: CircleAvatar(
+                    backgroundColor: Colors.white,
+                    child: ClipOval(
+                      child: Image.network(
+                        'https://i.pravatar.cc/150?img=1',
+                        fit: BoxFit.cover,
+                        width: 50,
+                        height: 50,
+                      ),
+                    ),
+                  ),
+                ),
                 title: Text('홍 길동'),
                 onTap: () {
                   if (kDebugMode) {
