@@ -62,7 +62,7 @@ class ChatRoomItem extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Text(
-                    chatRoomData.dayOfTheWeek,
+                    chatRoomData.recentChatDate,
                     overflow: TextOverflow.ellipsis,
                     maxLines: 1,
                   ),
